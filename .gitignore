@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Personal PRD and example files
+second-brain-prd example.md
+.agent/plans/second-brain-prd.md
+
+# Personal requirements (contains email, integrations config)
+.claude/skills/create-second-brain-prd/my-second-brain-requirements.md
+
+# Local Claude settings (machine-specific)
+.claude/settings.local.json
+
+# Obsidian generated state
+MyMemory/.obsidian/workspace.json
+MyMemory/.obsidian/workspace-mobile.json
+
+# Secrets and env files
+.env
+.env.*
+*.key
+*.pem
