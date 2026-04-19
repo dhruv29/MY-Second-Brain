@@ -70,3 +70,18 @@ uv run uvicorn app.main:app --reload --port 8123  # Dev server
 ```
 
 The `/validation/validate` command runs all of the above automatically and produces a health report.
+
+## Completed Phases
+- Phase 1: Foundation — vault seeded, memory files created, 8 wiki stubs, BOOTSTRAP ready (2026-04-19)
+
+## Build Commands
+```bash
+# Validate vault structure
+find MyMemory/ -type f -name "*.md" | sort
+
+# Check wiki index is up to date
+cat MyMemory/Memory/wiki/index.md
+
+# View wiki log
+cat MyMemory/Memory/wiki/log.md
+```
